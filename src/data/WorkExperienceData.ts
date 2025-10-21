@@ -14,7 +14,16 @@ export default [
       "• Optimizing creative performance for various devices and networks",
       "• Participating in the process from concept development to final testing",
     ],
-    techStack: ["PixiJS", "TypeScript", "Math", "Algorithms", "Figma", "iGaming"],
+    techStack: [
+      "PixiJS",
+      "TypeScript",
+      "Playable Ads",
+      "Optimization",
+      "Math",
+      "Algorithms",
+      "Spine Editor",
+      "Photoshop",
+    ],
   }),
   new JobInfo({
     title: "PixiJS Developer",
