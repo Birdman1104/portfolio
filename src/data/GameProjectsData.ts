@@ -10,6 +10,20 @@ export default [
     true
   ),
   new ProjectData(
+    "project-8",
+    "Playable Ad for Panic Singer (PixiJS)",
+    "img/projects/panic-singer.png",
+    `https://birdman1104.github.io/panic-singer-playable-v1/`,
+    "#9c1c27"
+  ),
+  new ProjectData(
+    "project-9",
+    "Slot Game (PixiJS, Client-Server)",
+    "img/projects/triple-slot.png",
+    `https://birdman1104.github.io/slot-triple-win/`,
+    "#033dfc"
+  ),
+  new ProjectData(
     "project-2",
     "Playrix Playable Ad Test Task (PixiJS)",
     "img/projects/playrix.png",

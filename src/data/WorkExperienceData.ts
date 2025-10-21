@@ -2,10 +2,25 @@ import JobInfo from "./JobInfo";
 
 export default [
   new JobInfo({
+    title: "Playables Developer",
+    company: "Nexters",
+    startDate: "February 2025",
+    endDate: "Nowadays",
+    responsibilities: [
+      "• Development of interactive Playable Ads using TypeScript",
+      "• Using PixiJS, ThreeJS and other libraries",
+      "• Preparing builds for advertising platforms",
+      "• Working with the existing codebase to improve, optimize and expand functionality",
+      "• Optimizing creative performance for various devices and networks",
+      "• Participating in the process from concept development to final testing",
+    ],
+    techStack: ["PixiJS", "TypeScript", "Math", "Algorithms", "Figma", "iGaming"],
+  }),
+  new JobInfo({
     title: "PixiJS Developer",
     company: "TokenWin",
     startDate: "March 2024",
-    endDate: "Nowadays",
+    endDate: "October 2024",
     responsibilities: [
       "• Develop and maintain blockchain-based games using PixiJS",
       "• Implement engaging and smooth animations for game elements and NFT displays",
@@ -89,4 +104,3 @@ export default [
     techStack: ["Phaser2", "PixiJS", "Spine", "Photoshop", "Math", "Algorithms", "Playable Ads"],
   }),
 ];
-
