@@ -24,6 +24,13 @@ export default [
     "#033dfc"
   ),
   new ProjectData(
+    "project-10",
+    "EvoSolar Website (VueJS)",
+    "img/projects/evosolar.png",
+    `https://evosolar.am/`,
+    "#c95e0c"
+  ),
+  new ProjectData(
     "project-2",
     "Playrix Playable Ad Test Task (PixiJS)",
     "img/projects/playrix.png",
