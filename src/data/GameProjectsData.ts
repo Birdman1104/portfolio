@@ -31,6 +31,13 @@ export default [
     "#c95e0c"
   ),
   new ProjectData(
+    "project-11",
+    "Rock-Paper-Scissors ultimate battle (PixiJS, MatterJS)",
+    "img/projects/rock-paper-scissors.png",
+    `https://birdman1104.github.io/rock-papers-scissors-battle/`,
+    "#7b1fa6ff"
+  ),
+  new ProjectData(
     "project-2",
     "Playrix Playable Ad Test Task (PixiJS)",
     "img/projects/playrix.png",
