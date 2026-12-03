@@ -1,40 +1,34 @@
 <template>
   <div>
     <div class="projects-list">
-      <template v-for="project in projects">
-        <div
-          :key="project.id"
-          @click="openURL(project.url)"
-          class="project-item"
-          :class="{ wide: project.isWide, high: project.isHigh }"
-        >
-          <div class="project-item-image" :style="{ 'background-image': 'url(' + project.iconUrl + ')' }"></div>
-          <div class="title-bar" :style="{ 'background-color': project.accentColor + 'DD' }">
-            <div class="title-text">
-              {{ project.name }}
-            </div>
+      <div
+        v-for="project in projects"
+        :key="project.id"
+        @click="openURL(project.url)"
+        class="project-item"
+        :class="{ wide: project.isWide, high: project.isHigh }"
+      >
+        <div class="project-item-image" :style="{ 'background-image': 'url(' + project.iconUrl + ')' }"></div>
+        <div class="title-bar" :style="{ 'background-color': project.accentColor + 'DD' }">
+          <div class="title-text">
+            {{ project.name }}
           </div>
         </div>
-      </template>
+      </div>
     </div>
   </div>
 </template>
 
-<script lang="ts">
-import Vue from "vue";
+<script setup lang="ts">
+import type ProjectData from "@/data/ProjectData";
 
-export default Vue.extend({
-  name: "ProjectsList",
-  props: {
-    projects: Array,
-  },
+defineProps<{
+  projects: ProjectData[];
+}>();
 
-  methods: {
-    openURL: function(url: string) {
-      window.open(url);
-    },
-  },
-});
+function openURL(url: string) {
+  window.open(url);
+}
 </script>
 
 <style scoped>

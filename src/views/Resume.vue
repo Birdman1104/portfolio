@@ -20,7 +20,7 @@
       </div>
     </div>
     <div class="photo">
-      <img src="img/resume-photo.png" alt="Photo of John" />
+      <img src="/img/resume-photo.png" alt="Photo of John" />
     </div>
 
     <div style="clear:both"></div>
@@ -28,9 +28,7 @@
     <div class="full-content">
       <h2>Work experience</h2>
 
-      <template v-for="work in workExperienceData">
-        <WorkExperience :key="work.startDate" :work="work" />
-      </template>
+      <WorkExperience v-for="work in workExperienceData" :key="work.startDate" :work="work" />
 
       <h2>Skills</h2>
 
@@ -89,24 +87,10 @@
   </div>
 </template>
 
-<script lang="ts">
+<script setup lang="ts">
 import SkillRate from "@/components/SkillRate.vue";
 import WorkExperience from "@/components/WorkExperience.vue";
-import workExperienceData from "@/data/WorkExperienceData.ts";
-import Vue from "vue";
-
-export default Vue.extend({
-  name: "Resume",
-  components: {
-    SkillRate,
-    WorkExperience,
-  },
-  data() {
-    return {
-      workExperienceData,
-    };
-  },
-});
+import workExperienceData from "@/data/WorkExperienceData";
 </script>
 
 <style scoped>

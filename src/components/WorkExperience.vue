@@ -4,13 +4,11 @@
       <h2>{{ work.title }} - {{ work.company }}</h2>
       <h4>{{ work.startDate }} - {{ work.endDate }}</h4>
       <div>
-        <template v-for="r in work.responsibilities">
-          <span :key="r.id">{{ r }}<br /></span>
-        </template>
+        <span v-for="(r, i) in work.responsibilities" :key="i">{{ r }}<br /></span>
       </div>
 
       <div class="tech-stack">
-        <p>Tech Stack: {{ getStringFromStack(work.techStack) }}</p>
+        <p>Tech Stack: {{ work.techStack.join(", ") }}</p>
       </div>
     </div>
 
@@ -18,32 +16,12 @@
   </div>
 </template>
 
-<script lang="ts">
-import Vue from "vue";
+<script setup lang="ts">
+import type JobInfo from "@/data/JobInfo";
 
-export default Vue.extend({
-  name: "WorkExperience",
-  props: {
-    work: {
-      type: Object,
-      required: true,
-      default: () => ({
-        title: "",
-        company: "",
-        startDate: "",
-        endDate: "",
-        responsibilities: [],
-        techStack: [],
-      }),
-    },
-  },
-
-  methods: {
-    getStringFromStack: function(techStack: string[]) {
-      return techStack.join(", ");
-    },
-  },
-});
+defineProps<{
+  work: JobInfo;
+}>();
 </script>
 
 <style scoped>

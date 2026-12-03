@@ -1,30 +1,19 @@
 <template>
-  <div id="app">
-    
-    <link rel="stylesheet" href="@/assets/projects/projects.css" type="text/css">
-
-    <Header />
-    <div class="main">
+  <Header />
+  <div class="main">
+    <router-view v-slot="{ Component }">
       <transition name="fade" mode="out-in">
-        <router-view/>
+        <component :is="Component" />
       </transition>
-    </div>
-    <Footer />
+    </router-view>
   </div>
+  <Footer />
 </template>
 
-<script lang="ts">
-import Vue from 'vue';
+<script setup lang="ts">
 import Header from './components/Header.vue';
 import Footer from './components/Footer.vue';
 import Helpers from './helpers';
-
-export default Vue.extend({
-  name: 'App',
-  components: {
-    Header, Footer
-  }
-});
 
 // Preload heavy images or gifs that are used in other pages
 Helpers.preloadImages([
@@ -114,7 +103,7 @@ h1 {
   transition-timing-function: ease;
 }
 
-.fade-enter,
+.fade-enter-from,
 .fade-leave-active {
   opacity: 0
 }
