@@ -14,9 +14,8 @@
       <br />
 
       <div style="margin-top:20px; margin-bottom:20px;">
-        <a class="download-link" href="d/CV_Arsen_Mazmanyan.pdf" target="_blank"
-          ><i class="fa fa-download fa-lg fa-fw"></i> Download my CV</a
-        >
+        <a class="download-link" href="d/CV_Arsen_Mazmanyan.pdf" target="_blank"><i
+            class="fa fa-download fa-lg fa-fw"></i> Download my CV</a>
         <div style="clear:both"></div>
       </div>
     </div>
@@ -44,6 +43,7 @@
         <SkillRate name="TypeScript" :rate="4" />
         <SkillRate name="Adobe Photoshop" :rate="3" />
         <SkillRate name="Vue.js" :rate="3" />
+        <SkillRate name="React" :rate="3" />
         <SkillRate name="ThreeJS" :rate="3" />
         <SkillRate name="MatterJS" :rate="3" />
       </div>
@@ -90,10 +90,10 @@
 </template>
 
 <script lang="ts">
-import Vue from "vue";
 import SkillRate from "@/components/SkillRate.vue";
-import workExperienceData from "@/data/WorkExperienceData.ts";
 import WorkExperience from "@/components/WorkExperience.vue";
+import workExperienceData from "@/data/WorkExperienceData.ts";
+import Vue from "vue";
 
 export default Vue.extend({
   name: "Resume",
@@ -117,6 +117,7 @@ h2 {
   padding: 0px;
   padding-top: 50px;
 }
+
 h3 {
   font-weight: 100;
   font-size: 1.6em;
@@ -124,6 +125,7 @@ h3 {
   padding: 0px;
   padding-top: 30px;
 }
+
 h4 {
   font-weight: 100;
   font-size: 1.3em;
